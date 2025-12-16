@@ -1,0 +1,162 @@
+================================================================================
+MODUL 3: OBJECT ORIENTED PROGRAMMING (OOP) DENGAN PYTHON
+================================================================================
+
+--- 3.1 Konsep Dasar Kelas dan Objek ---
+Data Mahasiswa:
+Nama: Budi Santoso, NIM: 123456789, Prodi: Geofisika
+Nama: Siti Aminah, NIM: 987654321, Prodi: Geologi
+Nama: Ahmad Rizki, NIM: 456789123, Prodi: Teknik Geomatika
+
+
+--- 3.2 Konsep Encapsulation ---
+Mengakses melalui method:
+Sensor ID: SENS001
+Lokasi: Gedung A
+Nilai Sinyal: 75
+
+Mencoba mengubah nilai sinyal:
+Nilai sinyal berhasil diubah menjadi: 85
+Error: Nilai sinyal harus antara 0 dan 100
+Error: Nilai sinyal harus antara 0 dan 100
+
+Mencoba akses langsung ke atribut private (tidak akan berhasil):
+sensor1.lokasi: Gedung A
+
+
+--- 3.3 Inheritance (Pewarisan) ---
+List asli dengan duplikat: ['magnetometer', 'gravimeter', 'magnetometer', 'seismograf', 'gravimeter']
+Set setelah menghapus duplikat: {'gravimeter', 'seismograf', 'magnetometer'}
+
+Informasi Alat Geofisika:
+1. Nama alat: Proton Magnetometer, Tipe: Portable, Sensitivitas: 0.1 nT, Rentang: 20,000-100,000 nT
+2. Nama alat: Lacoste Gravimeter, Tipe: Absolute, Akurasi: 0.01 mGal, Baterai: 48 jam
+
+
+--- 3.4 Polymorphism ---
+Memanggil method baca_data() untuk semua sensor:
+1. Membaca data umum sensor...
+2. Membaca data amplitude seismik dengan filter low-pass...
+3. Membaca data medan magnet dengan kalibrasi temperatur...
+
+
+--- 3.5 Studi Kasus Geofisika - Manajemen Data Sensor ---
+Menambahkan data ke sensor seismic:
+Data amplitude 2.0 berhasil ditambahkan ke sensor Seismic-01
+Data amplitude 0.22 berhasil ditambahkan ke sensor Seismic-01
+Data amplitude 0.92 berhasil ditambahkan ke sensor Seismic-01
+Data amplitude 2.54 berhasil ditambahkan ke sensor Seismic-01
+Data amplitude 4.6 berhasil ditambahkan ke sensor Seismic-01
+
+Menambahkan data ke sensor magnetik:
+Data magnetik 40600.46 nT berhasil ditambahkan ke sensor Magnetik-01
+Data magnetik 40869.31 nT berhasil ditambahkan ke sensor Magnetik-01
+Data magnetik 33882.31 nT berhasil ditambahkan ke sensor Magnetik-01
+Data magnetik 48359.51 nT berhasil ditambahkan ke sensor Magnetik-01
+Data magnetik 44394.01 nT berhasil ditambahkan ke sensor Magnetik-01
+
+Rata-rata amplitude sensor seismic: 2.06
+Rata-rata data sensor magnetik: 41621.12 nT
+
+--- Simulasi Pencatatan Otomatis (10 kali pembacaan) ---
+Data amplitude 2.35 berhasil ditambahkan ke sensor Seismic-01
+Data magnetik 36593.37 nT berhasil ditambahkan ke sensor Magnetik-01
+Data amplitude 2.99 berhasil ditambahkan ke sensor Seismic-01
+Data magnetik 32037.82 nT berhasil ditambahkan ke sensor Magnetik-01
+Data amplitude 2.77 berhasil ditambahkan ke sensor Seismic-01
+Data magnetik 32910.22 nT berhasil ditambahkan ke sensor Magnetik-01
+Data amplitude 2.43 berhasil ditambahkan ke sensor Seismic-01
+Data magnetik 36554.53 nT berhasil ditambahkan ke sensor Magnetik-01
+Data amplitude 2.22 berhasil ditambahkan ke sensor Seismic-01
+Data magnetik 31634.23 nT berhasil ditambahkan ke sensor Magnetik-01
+Data amplitude 0.27 berhasil ditambahkan ke sensor Seismic-01
+Data magnetik 37745.82 nT berhasil ditambahkan ke sensor Magnetik-01
+Data amplitude 1.39 berhasil ditambahkan ke sensor Seismic-01
+Data magnetik 38832.46 nT berhasil ditambahkan ke sensor Magnetik-01
+Data amplitude 1.33 berhasil ditambahkan ke sensor Seismic-01
+Data magnetik 37765.37 nT berhasil ditambahkan ke sensor Magnetik-01
+Data amplitude 1.94 berhasil ditambahkan ke sensor Seismic-01
+Data magnetik 38944.21 nT berhasil ditambahkan ke sensor Magnetik-01
+Data amplitude 0.47 berhasil ditambahkan ke sensor Seismic-01
+Data magnetik 33357.18 nT berhasil ditambahkan ke sensor Magnetik-01
+Rata-rata akhir seismic: 1.90
+Rata-rata akhir magnetik: 37632.05 nT
+
+
+================================================================================
+TUGAS AKHIR PRAKTIKUM - Sistem Manajemen Sensor Geofisika
+================================================================================
+Sensor Seismic Merapi berhasil ditambahkan ke sistem
+Sensor Seismic Krakatau berhasil ditambahkan ke sistem
+Sensor Gravitasi Jawa berhasil ditambahkan ke sistem
+Sensor Gravitasi Sumatera berhasil ditambahkan ke sistem
+Sensor Seismic Merapi (ID: SS001) telah diaktifkan
+Sensor Seismic Krakatau (ID: SS002) telah diaktifkan
+Sensor Gravitasi Jawa (ID: SG001) telah diaktifkan
+Sensor Gravitasi Sumatera (ID: SG002) telah diaktifkan
+
+--- Melakukan perekaman data ---
+
+Perekaman ke-1:
+
+--- Memulai perekaman data dari semua sensor ---
+Data direkam dari Seismic Merapi: 4.329333299163322
+Data direkam dari Seismic Krakatau: 8.244274310237413
+Data direkam dari Gravitasi Jawa: 978026.7522179702
+Data direkam dari Gravitasi Sumatera: 978034.3611583154
+
+Perekaman ke-2:
+
+--- Memulai perekaman data dari semua sensor ---
+Data direkam dari Seismic Merapi: 8.27500895622428
+Data direkam dari Seismic Krakatau: 7.656006524959887
+Data direkam dari Gravitasi Jawa: 978082.3431868219
+Data direkam dari Gravitasi Sumatera: 978017.0360267863
+
+Perekaman ke-3:
+
+--- Memulai perekaman data dari semua sensor ---
+Data direkam dari Seismic Merapi: 6.486419458456787
+Data direkam dari Seismic Krakatau: 9.582519758324302
+Data direkam dari Gravitasi Jawa: 978025.2744034586
+Data direkam dari Gravitasi Sumatera: 978001.4097701733
+
+================================================================================
+LAPORAN SISTEM MANAJEMEN SENSOR GEOFSIKA
+================================================================================
+No  Nama Sensor          Lokasi          Status       Jumlah Data  Rata-rata  Tipe/Spesifikasi    
+--------------------------------------------------------------------------------
+1   Seismic Merapi       Gunung Merapi   aktif        3            6.37       Seismic (200 Hz)
+2   Seismic Krakatau     Krakatau        aktif        3            8.49       Seismic (150 Hz)
+3   Gravitasi Jawa       Jawa Tengah     aktif        3            978044.79  Gravitasi (0.01 mGal)
+4   Gravitasi Sumatera   Sumatera Barat  aktif        3            978017.6   Gravitasi (0.02 mGal)
+================================================================================
+Total sensor: 4 | Total data: 12
+================================================================================
+
+--- Demonstrasi: Menonaktifkan sensor Seismic Merapi ---
+Sensor Seismic Merapi (ID: SS001) telah dinonaktifkan
+
+--- Perekaman setelah menonaktifkan sensor ---
+
+--- Memulai perekaman data dari semua sensor ---
+Data direkam dari Seismic Krakatau: 6.823746322532828
+Data direkam dari Gravitasi Jawa: 978053.8169102143
+Data direkam dari Gravitasi Sumatera: 978008.6130025649
+
+================================================================================
+LAPORAN SISTEM MANAJEMEN SENSOR GEOFSIKA
+================================================================================
+No  Nama Sensor          Lokasi          Status       Jumlah Data  Rata-rata  Tipe/Spesifikasi
+--------------------------------------------------------------------------------
+1   Seismic Merapi       Gunung Merapi   nonaktif     3            6.37       Seismic (200 Hz)
+2   Seismic Krakatau     Krakatau        aktif        4            8.07       Seismic (150 Hz)
+3   Gravitasi Jawa       Jawa Tengah     aktif        4            978047.04  Gravitasi (0.01 mGal)
+4   Gravitasi Sumatera   Sumatera Barat  aktif        4            978015.35  Gravitasi (0.02 mGal)
+================================================================================
+Total sensor: 4 | Total data: 15
+================================================================================
+
+================================================================================
+SELESAI: Semua latihan dan tugas akhir telah diimplementasikan
+================================================================================
